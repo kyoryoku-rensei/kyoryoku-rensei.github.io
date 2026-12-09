@@ -26,17 +26,17 @@
     },
     vn: {
       code: "Mã tin", detail: "Xem chi tiết",
-      noJobs: "Hiện chưa có tin tuyển dụng. Hãy nhắn tin để được tư vấn về công việc phù hợp với bạn.",
-      company: "Doanh nghiệp tuyển dụng", companyHidden: "Tên doanh nghiệp tuyển dụng sẽ được cho biết khi bạn liên hệ với chúng tôi qua Facebook.",
-      updated: "Cập nhật lần cuối", askJob: "Hỏi về tin tuyển dụng này", askHint: "Chỉ cần gửi mã tin qua tin nhắn",
-      back: "← Quay lại danh sách", notFound: "Không tìm thấy tin tuyển dụng này. Có thể tin đã kết thúc."
+      noJobs: "Hiện chưa có tin tuyển dụng nào. Hãy nhắn tin để chúng tôi tư vấn công việc phù hợp với bạn.",
+      company: "Công ty tuyển dụng", companyHidden: "Vui lòng liên hệ qua Facebook, chúng tôi sẽ cho bạn biết tên công ty tuyển dụng.",
+      updated: "Cập nhật lần cuối", askJob: "Hỏi về tin này", askHint: "Chỉ cần gửi mã tin qua tin nhắn",
+      back: "← Quay lại danh sách việc làm", notFound: "Không tìm thấy tin tuyển dụng này. Có thể tin đã ngừng tuyển."
     },
     mm: {
-      code: "ကြော်ငြာအမှတ်", detail: "အသေးစိတ် ကြည့်ရန်",
-      noJobs: "လက်ရှိ ခေါ်ယူနေသော အလုပ် မရှိသေးပါ။ သင့်နဲ့ သင့်တော်တဲ့ အလုပ်အကြောင်း message ပို့ပြီး တိုင်ပင်ပါ။",
-      company: "အလုပ်ရှင် ကုမ္ပဏီ", companyHidden: "Facebook မှ ဆက်သွယ်မေးမြန်းပါက အလုပ်ရှင် ကုမ္ပဏီအမည်ကို ပြောပြပေးပါမည်။",
-      updated: "နောက်ဆုံး ပြင်ဆင်ရက်", askJob: "ဒီအလုပ်အကြောင်း မေးမြန်းရန်", askHint: "ကြော်ငြာအမှတ်ကို message ပို့ရုံပါပဲ",
-      back: "← အလုပ်စာရင်းသို့ ပြန်သွားရန်", notFound: "ဤအလုပ်ကို ရှာမတွေ့ပါ။ ခေါ်ယူမှု ပြီးဆုံးသွားနိုင်ပါသည်။"
+      code: "အလုပ်ခေါ်စာ အမှတ်", detail: "အသေးစိတ် ကြည့်ရန်",
+      noJobs: "လက်ရှိ ခေါ်ယူနေတဲ့ အလုပ် မရှိသေးပါ။ သင်နဲ့ကိုက်ညီတဲ့ အလုပ်အကြောင်း Message ပို့ပြီး တိုင်ပင်လိုက်ပါ။",
+      company: "အလုပ်ရှင် ကုမ္ပဏီ", companyHidden: "Facebook မှာ မေးမြန်းရင် အလုပ်ရှင် ကုမ္ပဏီအမည်ကို ပြောပြပေးပါမယ်။",
+      updated: "နောက်ဆုံး ပြင်ဆင်သည့်ရက်", askJob: "ဒီအလုပ်အကြောင်း မေးမြန်းရန်", askHint: "အလုပ်ခေါ်စာ အမှတ်ကို Message ပို့ရုံပါပဲ",
+      back: "← အလုပ်စာရင်းသို့ ပြန်သွားရန်", notFound: "ဒီအလုပ်ကို ရှာမတွေ့ပါ။ ခေါ်ယူမှု ပြီးဆုံးသွားတာ ဖြစ်နိုင်ပါတယ်။"
     }
   };
   var t = T[LANG];

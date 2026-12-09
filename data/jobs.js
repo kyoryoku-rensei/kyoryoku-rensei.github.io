@@ -9,7 +9,7 @@ window.JOBS = [
   {
     id: "01",
     status: "open",
-    langs: ["vn", "mm"],
+    langs: ["vn","mm"],
     updated: "2026-12-09",
     icon: "kitchen",
     companyName: "",
@@ -109,93 +109,93 @@ window.JOBS = [
     },
 
     vn: {
-      title: "Nhân viên suất ăn tại bệnh viện, cơ sở phúc lợi",
+      title: "Nhân viên phục vụ suất ăn tại bệnh viện và cơ sở phúc lợi",
       location: "Sapporo, Asahikawa, Hakodate, Kitami (Hokkaido)",
-      employment: "Nhân viên hợp đồng (không thời hạn)",
-      wageMain: "1.200 yên / giờ",
-      wageSub: "Thu nhập tháng tham khảo: khoảng 206.400 yên (8 giờ/ngày × 21,5 ngày/tháng, chưa gồm tiền làm thêm giờ)",
+      employment: "Nhân viên hợp đồng (hợp đồng không xác định thời hạn)",
+      wageMain: "1.200 yên/giờ",
+      wageSub: "Thu nhập tháng tham khảo: khoảng 206.400 yên (trường hợp làm 8 giờ/ngày × 21,5 ngày/tháng; chưa bao gồm tiền làm thêm giờ)",
       points: [
-        "Giờ ăn của bệnh viện cố định nên dễ giữ nhịp sinh hoạt đều đặn",
-        "Ít công việc tiếp khách",
-        "Có ký túc xá (công ty trả 70% tiền nhà)"
+        "Giờ ăn ở bệnh viện cố định nên dễ duy trì nếp sinh hoạt đều đặn",
+        "Ít phải tiếp xúc, phục vụ khách hàng",
+        "Có ký túc xá (công ty chi trả 70% tiền thuê nhà)"
       ],
       sections: [
         { h: "Công việc", rows: [
-          ["Nội dung công việc", "Phục vụ suất ăn tại bệnh viện, cơ sở phúc lợi: chia và bày món, phát suất ăn, rửa bát đĩa, quản lý vệ sinh, dọn dẹp bếp..."],
-          ["Ngành", "Suất ăn cho cơ sở y tế, phúc lợi (ủy thác)"],
+          ["Nội dung công việc", "Phục vụ suất ăn tại bệnh viện và cơ sở phúc lợi: chia và trình bày món ăn, chuẩn bị và phát suất ăn, rửa bát đĩa, quản lý vệ sinh, dọn dẹp trong bếp, v.v."],
+          ["Ngành nghề", "Cung cấp suất ăn cho cơ sở y tế và phúc lợi (dịch vụ suất ăn theo hợp đồng ủy thác)"],
           ["Nơi làm việc", "Sapporo, Asahikawa, Hakodate, Kitami (Hokkaido)"],
-          ["Hình thức", "Nhân viên hợp đồng (không thời hạn). Thử việc 2 tháng (đãi ngộ và lương không thay đổi)."]
+          ["Hình thức tuyển dụng", "Nhân viên hợp đồng (hợp đồng không xác định thời hạn). Thời gian thử việc 2 tháng (chế độ đãi ngộ và mức lương không thay đổi trong thời gian này)."]
         ]},
         { h: "Lương và phụ cấp", rows: [
-          ["Lương", "1.200 yên / giờ"],
-          ["Thu nhập tháng tham khảo", "Khoảng 206.400 yên (khi làm 8 giờ/ngày × 21,5 ngày/tháng, chưa gồm tiền làm thêm giờ)"],
-          ["Ngày trả lương", "Chốt cuối tháng, trả ngày 15 tháng sau"],
-          ["Thưởng nhỏ", "2 lần/năm (tháng 7, tháng 12), mỗi lần 3.000 – 100.000 yên"],
-          ["Phụ cấp ăn", "140 yên × số ngày làm việc"],
-          ["Tiền đi lại", "Thanh toán theo thực tế (theo quy định công ty)"],
-          ["Khoản trừ", "Phí hội thân thiện 700 yên/tháng (trừ vào lương)"]
+          ["Mức lương", "1.200 yên/giờ"],
+          ["Thu nhập tháng tham khảo", "Khoảng 206.400 yên (trường hợp làm 8 giờ/ngày × 21,5 ngày/tháng; chưa bao gồm tiền làm thêm giờ)"],
+          ["Ngày chốt lương / trả lương", "Chốt lương vào cuối tháng, trả lương vào ngày 15 tháng sau"],
+          ["Thưởng nhỏ", "2 lần/năm (tháng 7 và tháng 12), mỗi lần từ 3.000 đến 100.000 yên"],
+          ["Phụ cấp ăn uống", "140 yên × số ngày đi làm"],
+          ["Phí đi lại", "Thanh toán theo chi phí thực tế (theo quy định của công ty)"],
+          ["Khoản khấu trừ", "Phí hội giao lưu nhân viên 700 yên/tháng (khấu trừ vào lương)"]
         ]},
         { h: "Thời gian làm việc và ngày nghỉ", rows: [
-          ["Giờ làm", "Làm theo ca trong khung 5:00 – 20:00. Làm thực tế 8 giờ, nghỉ giải lao nguyên tắc 1 giờ."],
+          ["Giờ làm việc", "Làm theo ca trong khung giờ 5:00 – 20:00. Thời gian làm việc thực tế 8 giờ, thời gian nghỉ giải lao về nguyên tắc là 1 giờ."],
           ["Làm thêm giờ", "Có (trung bình 10 – 20 giờ/tháng, tối đa 40 giờ/tháng)"],
-          ["Ngày nghỉ", "9 ngày/tháng, nghỉ Tết, nghỉ hè. Từ 108 ngày/năm trở lên."],
-          ["Nghỉ phép có lương", "Cấp theo luật sau 6 tháng làm việc liên tục và đi làm từ 80% số ngày quy định trở lên"]
+          ["Ngày nghỉ", "9 ngày/tháng, nghỉ cuối năm – đầu năm, nghỉ hè. Tổng số ngày nghỉ trong năm từ 108 ngày trở lên."],
+          ["Nghỉ phép có lương hằng năm", "Được cấp theo quy định của pháp luật khi làm việc liên tục 6 tháng kể từ ngày vào làm và đi làm từ 80% trở lên số ngày làm việc quy định"]
         ]},
-        { h: "Nhà ở và chế độ", rows: [
-          ["Ký túc xá", "Có nhà do công ty thuê. Tiền nhà khoảng 16.500 – 18.000 yên/tháng (công ty trả 70% tiền thuê 55.000 – 60.000 yên). Tiền điện nước, ga và chỗ đậu xe tự trả. Bảo hiểm hỏa hoạn do công ty trả. Có thể chọn phòng có sẵn nội thất nếu muốn."],
-          ["Bảo hiểm", "Đầy đủ bảo hiểm xã hội (y tế, hưu trí, việc làm, tai nạn lao động)"],
-          ["Khác", "Cho mượn đồng phục (gồm giày bếp). Khám sức khỏe khi vào làm tự trả, sau 2 tháng làm việc được hỗ trợ tối đa 10.000 yên. Xét nghiệm phân do công ty trả. Không có trợ cấp thôi việc. Nếu ở xa, công ty trả tiền đi lại khi đến nhận việc (chi phí chuyển nhà tự trả)."],
-          ["Hút thuốc", "Cấm hút thuốc trong khuôn viên (có chỗ hút thuốc ngoài trời)"]
+        { h: "Nhà ở và chế độ đãi ngộ", rows: [
+          ["Ký túc xá", "Có ký túc xá do công ty thuê. Phí ký túc xá khoảng 16.500 – 18.000 yên/tháng (công ty chi trả 70% tiền thuê nhà 55.000 – 60.000 yên). Tiền điện, nước, ga và phí đỗ xe do người lao động tự chi trả. Bảo hiểm hỏa hoạn do công ty chi trả. Có thể chọn phòng có sẵn đồ nội thất nếu có nhu cầu."],
+          ["Bảo hiểm", "Đầy đủ bảo hiểm xã hội (bảo hiểm y tế, bảo hiểm hưu trí phúc lợi, bảo hiểm việc làm, bảo hiểm tai nạn lao động)"],
+          ["Chế độ khác", "Cho mượn đồng phục (bao gồm giày bếp). Chi phí khám sức khỏe khi vào làm do người lao động tự chi trả; sau 2 tháng làm việc được hỗ trợ tối đa 10.000 yên. Chi phí xét nghiệm phân do công ty chi trả. Không có chế độ trợ cấp thôi việc. Trường hợp ở xa, công ty chi trả chi phí đi lại khi đến nhận việc (chi phí chuyển nhà do người lao động tự chi trả)."],
+          ["Phòng chống hút thuốc thụ động", "Cấm hút thuốc trong khuôn viên (có khu vực hút thuốc ngoài trời)"]
         ]},
         { h: "Điều kiện ứng tuyển", rows: [
-          ["Tư cách lưu trú", "Đáp ứng một trong các điều kiện sau: ① Đang lưu trú với tư cách Kỹ năng đặc định số 1 ngành dịch vụ ăn uống (外食業) ② Đã hoàn thành thực tập kỹ năng \"chế biến suất ăn tại cơ sở y tế, phúc lợi\""],
+          ["Tư cách lưu trú", "Đáp ứng một trong các điều kiện sau: ① Đang lưu trú tại Nhật với tư cách Kỹ năng đặc định số 1, lĩnh vực dịch vụ ăn uống (外食業) ② Đã hoàn thành thực tập kỹ năng ngành nghề \"Chế biến suất ăn tại cơ sở y tế, phúc lợi\" (医療・福祉施設給食製造)"],
           ["Tiếng Nhật", "JLPT N4 trở lên"],
-          ["Tuổi", "Không giới hạn"]
+          ["Độ tuổi", "Không giới hạn"]
         ]}
       ]
     },
 
     mm: {
-      title: "ဆေးရုံ・လူမှုဖူလုံရေးဌာန အစားအစာ ဝန်ဆောင်မှု ဝန်ထမ်း",
-      location: "ဆပ်ပိုရို၊ အာဆာဟိကာဝါ၊ ဟာကိုဒါတဲ၊ ခိတ်မိ (ဟော့ကိုက်ဒို)",
-      employment: "စာချုပ်ဝန်ထမ်း (သက်တမ်း ကန့်သတ်ချက် မရှိ)",
+      title: "ဆေးရုံ・လူမှုဖူလုံရေးဌာနများရှိ အစားအစာ ဝန်ဆောင်မှု ဝန်ထမ်း",
+      location: "ဆပ်ပိုရို၊ အာဆာဟိကာဝါ၊ ဟာကိုဒါတေး၊ ခိတမိ (ဟော့ကိုင်းဒိုး)",
+      employment: "စာချုပ်ဝန်ထမ်း (သက်တမ်းကန့်သတ်ချက် မရှိသော စာချုပ်)",
       wageMain: "တစ်နာရီ 1,200 ယန်း",
-      wageSub: "လစဉ်ဝင်ငွေ ခန့်မှန်း - 206,400 ယန်းခန့် (တစ်ရက် 8 နာရီ × တစ်လ 21.5 ရက်၊ အချိန်ပိုကြေး မပါ)",
+      wageSub: "လစဉ်ဝင်ငွေ ခန့်မှန်းခြေ - 206,400 ယန်းခန့် (တစ်ရက် 8 နာရီ × တစ်လ 21.5 ရက် လုပ်ကိုင်ပါက၊ အချိန်ပိုလုပ်ခ မပါဝင်)",
       points: [
-        "ဆေးရုံ၏ ထမင်းစားချိန် သတ်မှတ်ထားသဖြင့် နေ့စဉ်ဘဝကို ပုံမှန် ထိန်းရ လွယ်ကူ",
-        "ဧည့်ဝန်ဆောင်မှု အလုပ် နည်း",
-        "အဆောင် ရှိ (အိမ်လခ၏ 70% ကို ကုမ္ပဏီက ကျခံ)"
+        "ဆေးရုံ၏ ထမင်းကျွေးချိန် သတ်မှတ်ထားသောကြောင့် နေ့စဉ် လူနေမှုပုံစံကို ပုံမှန် ထိန်းရ လွယ်ကူသည်",
+        "ဧည့်သည်ကို တိုက်ရိုက် ဝန်ဆောင်မှုပေးရသော အလုပ် နည်းသည်",
+        "အဆောင် ရှိသည် (အိမ်လခ၏ 70% ကို ကုမ္ပဏီက ကျခံ)"
       ],
       sections: [
         { h: "အလုပ်", rows: [
-          ["အလုပ်အကြောင်းအရာ", "ဆေးရုံနှင့် လူမှုဖူလုံရေးဌာနများတွင် အစားအစာ ဝန်ဆောင်မှု - ဟင်းခွဲထည့်ခြင်း၊ အစားအစာ ဝေငှခြင်း၊ ပန်းကန်ဆေးခြင်း၊ သန့်ရှင်းရေး စီမံခြင်း၊ မီးဖိုချောင် သန့်ရှင်းရေး စသည်။"],
-          ["လုပ်ငန်းအမျိုးအစား", "ဆေးဘက်・လူမှုဖူလုံရေးဌာနများအတွက် အစားအစာ ဝန်ဆောင်မှု (ကန်ထရိုက်)"],
-          ["အလုပ်နေရာ", "ဆပ်ပိုရို၊ အာဆာဟိကာဝါ၊ ဟာကိုဒါတဲ၊ ခိတ်မိ (ဟော့ကိုက်ဒို)"],
-          ["အလုပ်အမျိုးအစား", "စာချုပ်ဝန်ထမ်း (သက်တမ်း ကန့်သတ်ချက် မရှိ)။ အစမ်းခန့်ကာလ 2 လ (လစာနှင့် အခြေအနေ မပြောင်းလဲ)။"]
+          ["အလုပ်အကြောင်းအရာ", "ဆေးရုံနှင့် လူမှုဖူလုံရေးဌာနများတွင် အစားအစာ ဝန်ဆောင်မှုလုပ်ငန်း - ဟင်းပွဲ ခွဲထည့်ခြင်း၊ အစားအစာ ဝေငှခြင်း၊ ပန်းကန်ဆေးခြင်း၊ အစားအသောက် သန့်ရှင်းရေး စီမံခြင်း၊ မီးဖိုချောင် သန့်ရှင်းရေး စသည်။"],
+          ["လုပ်ငန်းအမျိုးအစား", "ဆေးဘက်ဆိုင်ရာနှင့် လူမှုဖူလုံရေးဌာနများအတွက် အစားအစာ ဝန်ဆောင်မှု (ကန်ထရိုက်ဖြင့် တာဝန်ယူ)"],
+          ["အလုပ်နေရာ", "ဆပ်ပိုရို၊ အာဆာဟိကာဝါ၊ ဟာကိုဒါတေး၊ ခိတမိ (ဟော့ကိုင်းဒိုး)"],
+          ["ခန့်အပ်မှု ပုံစံ", "စာချုပ်ဝန်ထမ်း (သက်တမ်းကန့်သတ်ချက် မရှိသော စာချုပ်)။ အစမ်းခန့်ကာလ 2 လ (ထိုကာလအတွင်း လစာနှင့် ခံစားခွင့်များ မပြောင်းလဲပါ)။"]
         ]},
         { h: "လစာနှင့် ထောက်ပံ့ကြေး", rows: [
-          ["လစာ", "တစ်နာရီ 1,200 ယန်း"],
-          ["လစဉ်ဝင်ငွေ ခန့်မှန်း", "206,400 ယန်းခန့် (တစ်ရက် 8 နာရီ × တစ်လ 21.5 ရက် လုပ်ကိုင်ပါက၊ အချိန်ပိုကြေး မပါ)"],
-          ["လစာထုတ်ရက်", "လကုန်တွင် စာရင်းပိတ်ပြီး နောက်လ 15 ရက်နေ့တွင် ပေးချေ"],
-          ["ဆုကြေး", "တစ်နှစ် 2 ကြိမ် (ဇူလိုင်၊ ဒီဇင်ဘာ)၊ တစ်ကြိမ်လျှင် 3,000 – 100,000 ယန်း"],
-          ["အစားအသောက် ထောက်ပံ့ကြေး", "140 ယန်း × အလုပ်ဆင်းရက်"],
-          ["ခရီးစရိတ်", "အမှန်တကယ် ကုန်ကျငွေ ပေး (ကုမ္ပဏီ စည်းမျဉ်းအတိုင်း)"],
-          ["လစာမှ နုတ်ယူငွေ", "ဝန်ထမ်းအသင်းကြေး တစ်လ 700 ယန်း"]
+          ["လုပ်ခ", "တစ်နာရီ 1,200 ယန်း"],
+          ["လစဉ်ဝင်ငွေ ခန့်မှန်းခြေ", "206,400 ယန်းခန့် (တစ်ရက် 8 နာရီ × တစ်လ 21.5 ရက် လုပ်ကိုင်ပါက၊ အချိန်ပိုလုပ်ခ မပါဝင်)"],
+          ["လစာ စာရင်းပိတ်ရက် / ထုတ်ပေးရက်", "လကုန်တွင် စာရင်းပိတ်ပြီး နောက်လ 15 ရက်နေ့တွင် ထုတ်ပေး"],
+          ["ဆုကြေး (အသေး)", "တစ်နှစ် 2 ကြိမ် (ဇူလိုင်လ၊ ဒီဇင်ဘာလ)၊ တစ်ကြိမ်လျှင် 3,000 – 100,000 ယန်း"],
+          ["ထမင်းစရိတ် ထောက်ပံ့ကြေး", "140 ယန်း × အလုပ်ဆင်းရက်"],
+          ["အသွားအပြန် ခရီးစရိတ်", "အမှန်တကယ် ကုန်ကျစရိတ်အတိုင်း ပေး (ကုမ္ပဏီ စည်းမျဉ်းအရ)"],
+          ["လစာမှ နုတ်ယူငွေ", "ဝန်ထမ်း ချစ်ကြည်ရေးအသင်းကြေး တစ်လ 700 ယန်း (လစာမှ နုတ်ယူ)"]
         ]},
         { h: "အလုပ်ချိန်နှင့် ပိတ်ရက်", rows: [
-          ["အလုပ်ချိန်", "5:00 – 20:00 အတွင်း အလှည့်ကျ။ အမှန်တကယ် 8 နာရီ၊ နားချိန် မူအားဖြင့် 1 နာရီ။"],
-          ["အချိန်ပို", "ရှိ (တစ်လ ပျမ်းမျှ 10 – 20 နာရီ၊ အများဆုံး တစ်လ 40 နာရီ)"],
-          ["ပိတ်ရက်", "တစ်လ 9 ရက်၊ နှစ်ကူး ပိတ်ရက်၊ နွေရာသီ ပိတ်ရက်။ တစ်နှစ် 108 ရက်နှင့်အထက်။"],
-          ["လစာပြည့် ခွင့်", "6 လ ဆက်တိုက် လုပ်ကိုင်ပြီး သတ်မှတ်ရက်၏ 80% နှင့်အထက် တက်ရောက်ပါက ဥပဒေအတိုင်း ပေး"]
+          ["အလုပ်ချိန်", "5:00 – 20:00 အတွင်း အလှည့်ကျ (Shift) စနစ်။ အမှန်တကယ် အလုပ်ချိန် 8 နာရီ၊ နားချိန် မူအားဖြင့် 1 နာရီ။"],
+          ["အချိန်ပို အလုပ်", "ရှိ (တစ်လ ပျမ်းမျှ 10 – 20 နာရီ၊ အများဆုံး တစ်လ 40 နာရီ)"],
+          ["ပိတ်ရက်", "တစ်လ 9 ရက်၊ နှစ်ကုန်နှစ်ဆန်း ပိတ်ရက်၊ နွေရာသီ ပိတ်ရက်။ တစ်နှစ်လျှင် ပိတ်ရက် 108 ရက်နှင့်အထက်။"],
+          ["လစာပြည့် ခွင့်ရက် (နှစ်စဉ်)", "အလုပ်ဝင်ပြီး 6 လ ဆက်တိုက် လုပ်ကိုင်ကာ သတ်မှတ်အလုပ်ရက်၏ 80% နှင့်အထက် တက်ရောက်ပါက ဥပဒေအတိုင်း ရရှိမည်"]
         ]},
-        { h: "နေထိုင်ရေးနှင့် အခြား", rows: [
-          ["အဆောင်", "ကုမ္ပဏီ ငှားထားသော အဆောင် ရှိ။ အဆောင်ခ တစ်လ 16,500 – 18,000 ယန်းခန့် (အိမ်လခ 55,000 – 60,000 ယန်း၏ 70% ကို ကုမ္ပဏီက ကျခံ)။ မီး၊ ရေ၊ ဓာတ်ငွေ့ခနှင့် ကားရပ်ခ ကိုယ်တိုင်ကျခံ။ မီးအာမခံ ကုမ္ပဏီကျခံ။ လိုချင်ပါက ပရိဘောဂပါ အခန်း ရွေးနိုင်။"],
-          ["အာမခံ", "လူမှုဖူလုံရေး အာမခံ အပြည့်အစုံ (ကျန်းမာရေး၊ ပင်စင်၊ အလုပ်လက်မဲ့၊ အလုပ်ထိခိုက်မှု)"],
-          ["အခြား", "ယူနီဖောင်း ငှားပေး (မီးဖိုချောင်ဖိနပ် အပါအဝင်)။ အလုပ်ဝင်ချိန် ကျန်းမာရေးစစ်ဆေးခ ကိုယ်တိုင်ကျခံ၊ 2 လ လုပ်ကိုင်ပြီးနောက် အများဆုံး 10,000 ယန်း ပေး။ ဝမ်းစစ်ဆေးခ ကုမ္ပဏီကျခံ။ အလုပ်ထွက် ထောက်ပံ့ကြေး မရှိ။ အဝေးမှ လာပါက အလုပ်စဝင်ချိန် ခရီးစရိတ် ကုမ္ပဏီကျခံ (အိမ်ပြောင်းစရိတ် ကိုယ်တိုင်ကျခံ)။"],
-          ["ဆေးလိပ်", "ဝင်းအတွင်း ဆေးလိပ်မသောက်ရ (အပြင်ဘက်တွင် ဆေးလိပ်သောက်ရန် နေရာ ရှိ)"]
+        { h: "နေထိုင်ရေးနှင့် ခံစားခွင့်", rows: [
+          ["အဆောင်", "ကုမ္ပဏီက ငှားရမ်းထားသော အဆောင် ရှိ။ အဆောင်ခ တစ်လ 16,500 – 18,000 ယန်းခန့် (အိမ်လခ 55,000 – 60,000 ယန်း၏ 70% ကို ကုမ္ပဏီက ကျခံ)။ မီးခ၊ ရေခ၊ ဂက်စ်ခနှင့် ကားရပ်နားခ ကိုယ်တိုင်ကျခံ။ မီးအာမခံ ကုမ္ပဏီကျခံ။ လိုအပ်ပါက ပရိဘောဂ ပါဝင်သော အခန်းလည်း ရွေးချယ်နိုင်။"],
+          ["အာမခံ", "လူမှုဖူလုံရေး အာမခံ အပြည့်အစုံ (ကျန်းမာရေးအာမခံ၊ ဝန်ထမ်းပင်စင် (厚生年金)၊ အလုပ်အကိုင်အာမခံ၊ အလုပ်ခွင်ထိခိုက်မှု လျော်ကြေးအာမခံ)"],
+          ["အခြား", "ယူနီဖောင်း ငှားပေး (မီးဖိုချောင်သုံး ဖိနပ် အပါအဝင်)။ အလုပ်ဝင်ချိန် ကျန်းမာရေး စစ်ဆေးခကို ကိုယ်တိုင်ကျခံရပြီး၊ 2 လ လုပ်ကိုင်ပြီးနောက် အများဆုံး 10,000 ယန်း ထောက်ပံ့ပေး။ ဝမ်းစစ်ဆေးခ ကုမ္ပဏီကျခံ။ အလုပ်ထွက် ထောက်ပံ့ကြေး (退職金) စနစ် မရှိ။ အဝေးမှ လာရောက် အလုပ်ဝင်ပါက အလုပ်စဝင်ချိန် ခရီးစရိတ်ကို ကုမ္ပဏီက ကျခံ (အိမ်ပြောင်းစရိတ် ကိုယ်တိုင်ကျခံ)။"],
+          ["ဆေးလိပ်ငွေ့ ကာကွယ်ရေး", "ဝင်းအတွင်း ဆေးလိပ်သောက်ခွင့် မပြု (အပြင်ဘက်တွင် ဆေးလိပ်သောက်ရန် နေရာ ရှိ)"]
         ]},
-        { h: "လျှောက်ထားနိုင်သူ", rows: [
-          ["နေထိုင်ခွင့်", "အောက်ပါ တစ်ခုခုနှင့် ကိုက်ညီသူ - ① စားသောက်ဆိုင်လုပ်ငန်း (外食業) Tokutei Ginou 1 ဖြင့် နေထိုင်နေသူ ② \"ဆေးရုံ・လူမှုဖူလုံရေးဌာန အစားအစာ ထုတ်လုပ်ရေး\" Ginou Jisshu ပြီးဆုံးသူ"],
+        { h: "လျှောက်ထားနိုင်သူ အရည်အချင်း", rows: [
+          ["နေထိုင်ခွင့် အမျိုးအစား", "အောက်ပါ တစ်ခုခုနှင့် ကိုက်ညီသူ - ① စားသောက်ဆိုင်လုပ်ငန်း (外食業) နယ်ပယ်၏ \"အထူးနည်းပညာကျွမ်းကျင် နံပါတ် ၁\" (特定技能1号) နေထိုင်ခွင့်ဖြင့် ဂျပန်တွင် နေထိုင်နေသူ ② \"ဆေးဘက်・လူမှုဖူလုံရေးဌာန အစားအစာ ထုတ်လုပ်ရေး\" (医療・福祉施設給食製造) နည်းပညာကျွမ်းကျင်အလုပ်သင် (技能実習) ပြီးဆုံးသူ"],
           ["ဂျပန်စာ", "JLPT N4 နှင့်အထက်"],
           ["အသက်", "ကန့်သတ်ချက် မရှိ"]
         ]}
@@ -300,45 +300,45 @@ window.JOBS = [
     },
 
     vn: {
-      title: "Quản lý thi công xây dựng (kiến trúc)",
-      location: "Trụ sở: quận Shiroishi, Sapporo / Công trường: chủ yếu ở Sapporo và vùng lân cận (không thuyên chuyển)",
-      employment: "Nhân viên chính thức (không thời hạn)",
+      title: "Quản lý thi công xây dựng (công trình kiến trúc)",
+      location: "Trụ sở: quận Shiroishi, Sapporo / Công trường: chủ yếu tại Sapporo và khu vực lân cận (không thuyên chuyển nơi làm việc)",
+      employment: "Nhân viên chính thức (hợp đồng không xác định thời hạn)",
       wageMain: "Lương tháng 261.000 – 486.000 yên",
-      wageSub: "Đã gồm phụ cấp cố định. Thu nhập năm dự kiến 4 – 7 triệu yên (quyết định theo quy định công ty, dựa trên kinh nghiệm, tuổi và năng lực).",
+      wageSub: "Đã bao gồm phụ cấp cố định. Thu nhập năm dự kiến: 4 – 7 triệu yên (quyết định theo quy định của công ty, có xem xét kinh nghiệm, độ tuổi và năng lực).",
       points: [
-        "Thời gian làm việc bình quân của nhân viên: 16 năm",
-        "Hỗ trợ chi phí lấy chứng chỉ (施工管理技士 cấp 1, 2, kiến trúc sư...)",
-        "Không thuyên chuyển. Có thể ổn định và làm việc lâu dài tại Sapporo"
+        "Thâm niên làm việc bình quân của nhân viên: 16 năm",
+        "Hỗ trợ chi phí lấy chứng chỉ (Kỹ sư quản lý thi công kiến trúc hạng 1, hạng 2, kiến trúc sư, v.v.)",
+        "Không thuyên chuyển — có thể an cư và gắn bó lâu dài tại Sapporo"
       ],
       sections: [
         { h: "Công việc", rows: [
-          ["Nội dung công việc", "Quản lý thi công tại công trường xây dựng: kế hoạch công trình tạm, kế hoạch thi công, quản lý chi phí, an toàn, tiến độ, chất lượng... Tham gia nhiều loại công trình: tòa nhà văn phòng, cơ sở phúc lợi, công trình công cộng, thương mại, nhà chung cư, nhà ở theo thiết kế riêng..."],
-          ["Ngành", "Thiết kế và thi công công trình kiến trúc / thi công công trình dân dụng"],
-          ["Nơi làm việc", "Trụ sở: quận Shiroishi, thành phố Sapporo, Hokkaido. Công trường: chủ yếu ở Sapporo và vùng lân cận. Không thuyên chuyển."],
-          ["Hình thức", "Nhân viên chính thức (không thời hạn)"]
+          ["Nội dung công việc", "Quản lý thi công tại công trường xây dựng: phụ trách toàn bộ nghiệp vụ quản lý thi công như lập kế hoạch công trình tạm, lập kế hoạch thi công, quản lý chi phí, quản lý an toàn, quản lý tiến độ, quản lý chất lượng. Bạn sẽ tham gia nhiều loại công trình đa dạng: tòa nhà văn phòng, cơ sở phúc lợi, công trình công cộng, công trình thương mại, nhà chung cư, nhà ở xây theo yêu cầu, v.v."],
+          ["Ngành nghề", "Thiết kế và thi công công trình kiến trúc / Thi công công trình hạ tầng kỹ thuật (土木)"],
+          ["Nơi làm việc", "Trụ sở: quận Shiroishi, thành phố Sapporo, Hokkaido. Công trường: chủ yếu tại Sapporo và khu vực lân cận. Không thuyên chuyển nơi làm việc."],
+          ["Hình thức tuyển dụng", "Nhân viên chính thức (hợp đồng không xác định thời hạn)"]
         ]},
         { h: "Lương và phụ cấp", rows: [
-          ["Lương", "Lương tháng 261.000 – 486.000 yên (đã gồm phụ cấp cố định). Quyết định theo quy định công ty, dựa trên kinh nghiệm, tuổi và năng lực."],
+          ["Mức lương", "Lương tháng 261.000 – 486.000 yên (đã bao gồm phụ cấp cố định). Quyết định theo quy định của công ty, có xem xét kinh nghiệm, độ tuổi và năng lực."],
           ["Thu nhập năm dự kiến", "4 – 7 triệu yên"],
-          ["Tăng lương / Thưởng", "Tăng lương 1 lần/năm. Thưởng 2 lần/năm (tháng 3, tháng 12), thực tế các năm trước: 4 tháng lương."],
-          ["Các loại phụ cấp", "Phụ cấp đi lại, chứng chỉ, nhà ở, gia đình, công trường, nhiên liệu..."],
-          ["Làm thêm giờ", "Có. Chi tiết như tiền làm thêm giờ sẽ được xác nhận và quyết định theo kinh nghiệm, điều kiện."]
+          ["Tăng lương / Thưởng", "Tăng lương 1 lần/năm. Thưởng 2 lần/năm (tháng 3 và tháng 12); thực tế các năm trước: tương đương 4 tháng lương."],
+          ["Các khoản phụ cấp", "Phụ cấp đi lại, phụ cấp chứng chỉ, phụ cấp nhà ở, phụ cấp gia đình (người phụ thuộc), phụ cấp công trường, phụ cấp nhiên liệu, v.v."],
+          ["Làm thêm giờ", "Có. Chi tiết như tiền làm thêm giờ sẽ được xác nhận và quyết định tùy theo kinh nghiệm và điều kiện."]
         ]},
         { h: "Thời gian làm việc và ngày nghỉ", rows: [
-          ["Giờ làm", "8:00 – 17:30 (nghỉ giải lao 1 giờ 30 phút)"],
-          ["Ngày nghỉ", "Thứ Bảy, Chủ Nhật, ngày lễ, nghỉ hè, nghỉ Tết, nghỉ Olympic, nghỉ World Cup. Khoảng 124 ngày/năm (theo lịch công ty)."]
+          ["Giờ làm việc", "8:00 – 17:30 (nghỉ giải lao 1 giờ 30 phút)"],
+          ["Ngày nghỉ", "Thứ Bảy, Chủ Nhật, ngày lễ, nghỉ hè, nghỉ cuối năm – đầu năm, nghỉ dịp Thế vận hội (Olympic), nghỉ dịp World Cup. Tổng số ngày nghỉ trong năm khoảng 124 ngày (theo lịch của công ty)."]
         ]},
-        { h: "Chế độ", rows: [
-          ["Bảo hiểm", "Đầy đủ bảo hiểm xã hội (y tế, hưu trí, việc làm, tai nạn lao động)"],
-          ["Phúc lợi", "Trợ cấp thôi việc, chế độ tái tuyển dụng, nghỉ chăm con / chăm sóc người thân, hỗ trợ chi phí lấy chứng chỉ, tiền mừng khi lấy được chứng chỉ, hỗ trợ học bổng, du lịch công ty, tiệc giao lưu..."],
-          ["Hút thuốc", "Cấm hút thuốc hoàn toàn trong nhà"]
+        { h: "Chế độ đãi ngộ", rows: [
+          ["Bảo hiểm", "Đầy đủ bảo hiểm xã hội (bảo hiểm y tế, bảo hiểm hưu trí phúc lợi, bảo hiểm việc làm, bảo hiểm tai nạn lao động)"],
+          ["Phúc lợi", "Chế độ trợ cấp thôi việc, chế độ tái tuyển dụng, chế độ nghỉ chăm con và nghỉ chăm sóc người thân, hỗ trợ chi phí lấy chứng chỉ, tiền thưởng chúc mừng khi đạt chứng chỉ, chế độ hỗ trợ học bổng (奨学金), du lịch công ty, tiệc giao lưu nhân viên, v.v."],
+          ["Phòng chống hút thuốc thụ động", "Cấm hút thuốc hoàn toàn trong nhà"]
         ]},
         { h: "Điều kiện ứng tuyển", rows: [
-          ["Bắt buộc", "Có kinh nghiệm thực tế quản lý thi công kiến trúc / Có bằng lái xe ô tô thông thường"],
-          ["Ưu tiên", "Có chứng chỉ 建築施工管理技士, kiến trúc sư..."],
-          ["Tư cách lưu trú", "Có tư cách lưu trú được phép làm việc, hoặc có thể xin cấp / chuyển đổi"],
-          ["Tiếng Nhật", "Khoảng N2. Dù không có chứng chỉ, bạn vẫn có thể ứng tuyển nếu đã đạt trình độ tương đương nhờ chủ động giao tiếp với người Nhật tại nơi làm việc ở Nhật."],
-          ["Tuổi", "Không giới hạn (coi trọng kinh nghiệm và năng lực)"]
+          ["Bắt buộc", "Có kinh nghiệm thực tế về quản lý thi công công trình kiến trúc / Có bằng lái xe ô tô thông thường của Nhật (普通自動車運転免許)"],
+          ["Ưu tiên", "Người có chứng chỉ như Kỹ sư quản lý thi công kiến trúc (建築施工管理技士), kiến trúc sư (建築士), v.v."],
+          ["Tư cách lưu trú", "Có tư cách lưu trú được phép làm việc, hoặc có thể xin cấp mới / chuyển đổi sang tư cách đó"],
+          ["Tiếng Nhật", "Dự kiến khoảng trình độ N2. Dù không có chứng chỉ, bạn vẫn có thể ứng tuyển nếu đã đạt trình độ tiếng Nhật tương đương thông qua công việc, nhờ chủ động giao tiếp với người Nhật tại nơi làm việc ở Nhật Bản."],
+          ["Độ tuổi", "Không giới hạn (coi trọng kinh nghiệm và năng lực)"]
         ]}
       ]
     }
