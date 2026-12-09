@@ -4,9 +4,7 @@
 
   var CONTACT = {
     vn: "https://m.me/kyoryoku.vietnam",
-    mm: "https://m.me/kyoryoku.myanmar",
-    ja: "https://m.me/kyoryoku.vietnam",
-    en: "https://m.me/kyoryoku.vietnam"
+    mm: "https://m.me/kyoryoku.myanmar"
   };
 
   var T = {
@@ -96,7 +94,37 @@
     });
   }
 
+  // 日本語・英語ページ：相談ボタンを押すと、ベトナム向け／ミャンマー向けのどちらに相談するか選べる
+  var PICK = {
+    ja: { q: "どちらのFacebookで相談しますか？", vn: "ベトナム向けページで相談", mm: "ミャンマー向けページで相談", close: "閉じる" },
+    en: { q: "Which Facebook page would you like to contact?", vn: "Vietnam page", mm: "Myanmar page", close: "Close" }
+  };
+  var picker = null;
+  function openPicker() {
+    if (!picker) {
+      var p = PICK[LANG];
+      picker = document.createElement("div");
+      picker.className = "picker";
+      picker.innerHTML =
+        '<div class="picker__box board board-frame" role="dialog" aria-modal="true">' +
+        '<p class="chalk-title picker__q">' + p.q + "</p>" +
+        '<a class="btn btn--orange" target="_blank" rel="noopener" href="' + CONTACT.vn + '">' + p.vn + "</a>" +
+        '<a class="btn btn--orange" target="_blank" rel="noopener" href="' + CONTACT.mm + '">' + p.mm + "</a>" +
+        '<button type="button" class="btn btn--ghost picker__close">' + p.close + "</button></div>";
+      picker.addEventListener("click", function (e) {
+        if (e.target === picker || e.target.classList.contains("picker__close") || e.target.tagName === "A") picker.classList.remove("is-open");
+      });
+      document.body.appendChild(picker);
+    }
+    picker.classList.add("is-open");
+  }
+
   function setContact(a) {
+    if (CHECK_LANG) {
+      a.href = "#";
+      a.addEventListener("click", function (e) { e.preventDefault(); openPicker(); });
+      return;
+    }
     a.href = CONTACT[LANG];
     a.target = "_blank";
     a.rel = "noopener";
