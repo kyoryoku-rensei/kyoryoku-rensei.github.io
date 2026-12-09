@@ -6,6 +6,11 @@
     vn: "https://m.me/kyoryoku.vietnam",
     mm: "https://m.me/kyoryoku.myanmar"
   };
+  var PAGES = {
+    contact: CONTACT,
+    fb: { vn: "https://www.facebook.com/kyoryoku.vietnam/", mm: "https://www.facebook.com/kyoryoku.myanmar" },
+    tt: { vn: "https://www.tiktok.com/@kyoryoku_vietnam", mm: "https://www.tiktok.com/@kyoryoku_myanma" }
+  };
 
   var T = {
     ja: {
@@ -62,13 +67,9 @@
       '<path d="M20 78 h84" stroke="#8fd3ff" stroke-width="3"/></g></svg>'
   };
 
-  function jaSub(job) {
-    return LANG === "ja" ? "" : '<p class="job-card__ja" lang="ja">' + esc(job.ja.title) + "</p>";
-  }
-  function publishedNote(job) {
-    if (!CHECK_LANG) return "";
-    return '<p class="published">' + t.published + ": " + job.langs.map(function (l) { return t.langNames[l]; }).join(" / ") + "</p>";
-  }
+  // どの言語でも表示内容は同じ（言語だけが違う）
+  function jaSub(job) { return ""; }
+  function publishedNote(job) { return ""; }
 
   function card(job) {
     var d = job[LANG];
@@ -96,39 +97,41 @@
 
   // 日本語・英語ページ：相談ボタンを押すと、ベトナム向け／ミャンマー向けのどちらに相談するか選べる
   var PICK = {
-    ja: { q: "どちらのFacebookで相談しますか？", vn: "ベトナム向けページで相談", mm: "ミャンマー向けページで相談", close: "閉じる" },
-    en: { q: "Which Facebook page would you like to contact?", vn: "Vietnam page", mm: "Myanmar page", close: "Close" }
+    ja: { q: "どちらのページを開きますか？", vn: "ベトナム向けページ", mm: "ミャンマー向けページ", close: "閉じる" },
+    en: { q: "Which page would you like to open?", vn: "Vietnam page", mm: "Myanmar page", close: "Close" }
   };
   var picker = null;
-  function openPicker() {
+  function openPicker(kind) {
+    var p = PICK[LANG], urls = PAGES[kind] || CONTACT;
     if (!picker) {
-      var p = PICK[LANG];
       picker = document.createElement("div");
       picker.className = "picker";
-      picker.innerHTML =
-        '<div class="picker__box board board-frame" role="dialog" aria-modal="true">' +
-        '<p class="chalk-title picker__q">' + p.q + "</p>" +
-        '<a class="btn btn--orange" target="_blank" rel="noopener" href="' + CONTACT.vn + '">' + p.vn + "</a>" +
-        '<a class="btn btn--orange" target="_blank" rel="noopener" href="' + CONTACT.mm + '">' + p.mm + "</a>" +
-        '<button type="button" class="btn btn--ghost picker__close">' + p.close + "</button></div>";
       picker.addEventListener("click", function (e) {
         if (e.target === picker || e.target.classList.contains("picker__close") || e.target.tagName === "A") picker.classList.remove("is-open");
       });
       document.body.appendChild(picker);
     }
+    picker.innerHTML =
+      '<div class="picker__box board board-frame" role="dialog" aria-modal="true">' +
+      '<p class="chalk-title picker__q">' + p.q + "</p>" +
+      '<a class="btn btn--orange" target="_blank" rel="noopener" href="' + urls.vn + '">' + p.vn + "</a>" +
+      '<a class="btn btn--orange" target="_blank" rel="noopener" href="' + urls.mm + '">' + p.mm + "</a>" +
+      '<button type="button" class="btn btn--ghost picker__close">' + p.close + "</button></div>";
     picker.classList.add("is-open");
   }
 
-  function setContact(a) {
+  function bindLink(a, kind) {
     if (CHECK_LANG) {
       a.href = "#";
-      a.addEventListener("click", function (e) { e.preventDefault(); openPicker(); });
+      a.addEventListener("click", function (e) { e.preventDefault(); openPicker(kind); });
       return;
     }
-    a.href = CONTACT[LANG];
+    a.href = PAGES[kind][LANG];
     a.target = "_blank";
     a.rel = "noopener";
   }
+  function setContact(a) { bindLink(a, "contact"); }
+  document.querySelectorAll("[data-pick]").forEach(function (a) { bindLink(a, a.getAttribute("data-pick")); });
   document.querySelectorAll("[data-contact]").forEach(setContact);
 
   // list page
@@ -154,7 +157,7 @@
         '<div class="detail-head__ill">' + (ICONS[job.icon] || "") + "</div>" +
         '<div><span class="chip">' + t.code + "-" + esc(job.id) + "</span>" +
         '<h1 class="chalk-title chalk-write">' + esc(d.title) + "</h1>" +
-        (LANG === "ja" ? "" : '<p class="detail-head__ja" lang="ja">' + esc(job.ja.title) + "</p>") +
+        
         "</div></header>" + publishedNote(job) +
         '<div class="wage-box"><strong>' + esc(d.wageMain) + "</strong><span>" + esc(d.wageSub) + "</span></div>" +
         '<ul class="job-card__points detail-points">' + d.points.map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ul>";
