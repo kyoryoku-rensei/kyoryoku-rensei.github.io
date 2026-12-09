@@ -1,8 +1,8 @@
 /*
-  求人データ
+  求人データ（日本語 ja を基準に、英語 en・ベトナム語 vn・ミャンマー語 mm を同じ意味でそろえる）
   - 求人を追加するときは、この配列に1件ずつ追加する
   - status: "open"（募集中）のものだけがサイトに表示される。締め切ったら "closed" にするか、データごと削除する
-  - langs: 表示する言語ページ（"vn" = ベトナム語, "mm" = ミャンマー語）
+  - langs: 公開する言語ページ（"vn" = ベトナム語, "mm" = ミャンマー語）。ja / en は確認用で、募集中の求人をすべて表示する
   - 企業名は、企業の了解がある場合のみ companyName に入れる（空なら「お問い合わせください」と表示）
 */
 window.JOBS = [
@@ -13,7 +13,100 @@ window.JOBS = [
     updated: "2026-12-09",
     icon: "kitchen",
     companyName: "",
-    ja: { title: "病院・福祉施設の給食提供スタッフ" },
+
+    ja: {
+      title: "病院・福祉施設の給食提供スタッフ",
+      location: "札幌市、旭川市、函館市、北見市（北海道）",
+      employment: "契約社員（期間の定めなし）",
+      wageMain: "時給1,200円",
+      wageSub: "月収の目安：約206,400円（1日8時間×月21.5日勤務の場合。残業代を含まない）",
+      points: [
+        "病院の食事の時間が決まっているので、生活リズムを整えやすい",
+        "接客の仕事が少ない",
+        "寮あり（家賃の70%を会社が負担）"
+      ],
+      sections: [
+        { h: "仕事", rows: [
+          ["仕事内容", "病院・福祉施設での給食提供業務。盛り付け、配膳、食事提供、食器洗浄、衛生管理、厨房内の清掃など。"],
+          ["業種", "医療・福祉施設の給食（委託給食）"],
+          ["勤務地", "札幌市、旭川市、函館市、北見市（北海道）"],
+          ["雇用形態", "契約社員（期間の定めなし）。試用期間2か月（その間の待遇・給与の変更なし）。"]
+        ]},
+        { h: "給与・手当", rows: [
+          ["賃金", "時給1,200円"],
+          ["月収の目安", "約206,400円（1日8時間×月21.5日勤務の場合。残業代を含まない）"],
+          ["給与支払日", "月末締め・翌月15日払い"],
+          ["ミニボーナス", "年2回（7月・12月）、1回3,000円〜100,000円"],
+          ["食事手当", "140円×勤務日数"],
+          ["通勤交通費", "実費支給（会社規定による）"],
+          ["控除", "親睦会費 月700円（給与から控除）"]
+        ]},
+        { h: "勤務時間・休日", rows: [
+          ["勤務時間", "5:00〜20:00の間でシフト制。実働8時間、休憩は原則1時間。"],
+          ["時間外労働", "あり（月平均10〜20時間、上限は月40時間）"],
+          ["休日", "月9日、年末年始休暇、夏季休暇。年間休日108日以上。"],
+          ["有給休暇", "入社6か月継続勤務し、所定労働日の8割以上出勤した場合、法定どおり付与"]
+        ]},
+        { h: "住まい・待遇", rows: [
+          ["寮", "会社借り上げ寮あり。寮費は月16,500〜18,000円程度（家賃55,000〜60,000円の70%を会社負担）。光熱費・駐車場代は本人負担。火災保険は会社負担。希望すれば家具付きの部屋も可。"],
+          ["保険", "社会保険完備（健康保険、厚生年金、雇用保険、労災保険）"],
+          ["その他", "制服貸与（コックシューズ含む）。入社時の健康診断は自己負担、在籍2か月で上限10,000円を支給。検便は会社負担。退職金制度なし。遠方から入社する場合、赴任時の交通費は会社負担（引越し費用は自己負担）。"],
+          ["受動喫煙防止", "敷地内禁煙（屋外に喫煙場所あり）"]
+        ]},
+        { h: "応募資格", rows: [
+          ["在留資格", "次のいずれかに当てはまる方。①外食業分野の特定技能1号で在留している方 ②技能実習「医療・福祉施設給食製造作業」を修了した方"],
+          ["日本語", "JLPT N4以上"],
+          ["年齢", "不問"]
+        ]}
+      ]
+    },
+
+    en: {
+      title: "Meal service staff at hospitals and welfare facilities",
+      location: "Sapporo, Asahikawa, Hakodate, Kitami (Hokkaido)",
+      employment: "Contract employee (no fixed term)",
+      wageMain: "1,200 yen per hour",
+      wageSub: "Monthly income guide: about 206,400 yen (8 hours/day × 21.5 days/month, excluding overtime pay)",
+      points: [
+        "Hospital meal times are fixed, so it is easy to keep a regular daily rhythm",
+        "Little customer-service work",
+        "Dormitory available (the company pays 70% of the rent)"
+      ],
+      sections: [
+        { h: "Job", rows: [
+          ["Job description", "Meal service at hospitals and welfare facilities: portioning and plating, serving meals, washing dishes, hygiene management, cleaning the kitchen, etc."],
+          ["Industry", "Meal service for medical and welfare facilities (contracted)"],
+          ["Work location", "Sapporo, Asahikawa, Hakodate, Kitami (Hokkaido)"],
+          ["Employment type", "Contract employee (no fixed term). 2-month probation period (no change in conditions or pay)."]
+        ]},
+        { h: "Pay and allowances", rows: [
+          ["Pay", "1,200 yen per hour"],
+          ["Monthly income guide", "About 206,400 yen (when working 8 hours/day × 21.5 days/month, excluding overtime pay)"],
+          ["Payday", "Closing at the end of the month, paid on the 15th of the following month"],
+          ["Mini bonus", "Twice a year (July and December), 3,000 – 100,000 yen each time"],
+          ["Meal allowance", "140 yen × number of working days"],
+          ["Commuting allowance", "Actual cost (according to company rules)"],
+          ["Deduction", "Social club fee 700 yen/month (deducted from salary)"]
+        ]},
+        { h: "Working hours and days off", rows: [
+          ["Working hours", "Shifts between 5:00 and 20:00. 8 hours of actual work, 1-hour break in principle."],
+          ["Overtime", "Yes (10 – 20 hours/month on average, up to 40 hours/month)"],
+          ["Days off", "9 days/month, New Year holidays, summer holidays. 108 or more days off per year."],
+          ["Paid leave", "Granted by law after 6 months of continuous work with attendance of 80% or more of scheduled working days"]
+        ]},
+        { h: "Housing and benefits", rows: [
+          ["Dormitory", "Company-leased dormitory available. About 16,500 – 18,000 yen/month (the company pays 70% of the 55,000 – 60,000 yen rent). Utilities and parking are paid by the employee. Fire insurance is paid by the company. Furnished rooms available on request."],
+          ["Insurance", "Full social insurance (health insurance, pension, employment insurance, workers' accident insurance)"],
+          ["Other", "Uniform provided (including kitchen shoes). Health check at joining is paid by the employee; up to 10,000 yen is provided after 2 months of employment. Stool test is paid by the company. No retirement allowance. If joining from far away, travel costs to start work are paid by the company (moving costs are paid by the employee)."],
+          ["Smoking", "No smoking on the premises (outdoor smoking area available)"]
+        ]},
+        { h: "Requirements", rows: [
+          ["Residence status", "One of the following: ① Currently living in Japan with Specified Skilled Worker (i) status in the food service industry (外食業) ② Completed Technical Intern Training in \"meal production at medical and welfare facilities\""],
+          ["Japanese", "JLPT N4 or above"],
+          ["Age", "No limit"]
+        ]}
+      ]
+    },
 
     vn: {
       title: "Nhân viên suất ăn tại bệnh viện, cơ sở phúc lợi",
@@ -22,22 +115,22 @@ window.JOBS = [
       wageMain: "1.200 yên / giờ",
       wageSub: "Thu nhập tháng tham khảo: khoảng 206.400 yên (8 giờ/ngày × 21,5 ngày/tháng, chưa gồm tiền làm thêm giờ)",
       points: [
-        "Giờ ăn của bệnh viện cố định, dễ sắp xếp cuộc sống",
+        "Giờ ăn của bệnh viện cố định nên dễ giữ nhịp sinh hoạt đều đặn",
         "Ít công việc tiếp khách",
-        "Có ký túc xá, công ty trả 70% tiền nhà"
+        "Có ký túc xá (công ty trả 70% tiền nhà)"
       ],
       sections: [
         { h: "Công việc", rows: [
-          ["Nội dung", "Phục vụ suất ăn tại bệnh viện, cơ sở phúc lợi: chia suất ăn, bày món, phát suất ăn, rửa bát đĩa, quản lý vệ sinh, dọn dẹp bếp."],
-          ["Ngành", "Suất ăn (ủy thác) cho cơ sở y tế, phúc lợi"],
+          ["Nội dung công việc", "Phục vụ suất ăn tại bệnh viện, cơ sở phúc lợi: chia và bày món, phát suất ăn, rửa bát đĩa, quản lý vệ sinh, dọn dẹp bếp..."],
+          ["Ngành", "Suất ăn cho cơ sở y tế, phúc lợi (ủy thác)"],
           ["Nơi làm việc", "Sapporo, Asahikawa, Hakodate, Kitami (Hokkaido)"],
           ["Hình thức", "Nhân viên hợp đồng (không thời hạn). Thử việc 2 tháng (đãi ngộ và lương không thay đổi)."]
         ]},
         { h: "Lương và phụ cấp", rows: [
           ["Lương", "1.200 yên / giờ"],
-          ["Thu nhập tháng tham khảo", "Khoảng 206.400 yên (trường hợp làm 8 giờ/ngày × 21,5 ngày/tháng, chưa gồm tiền làm thêm giờ)"],
+          ["Thu nhập tháng tham khảo", "Khoảng 206.400 yên (khi làm 8 giờ/ngày × 21,5 ngày/tháng, chưa gồm tiền làm thêm giờ)"],
           ["Ngày trả lương", "Chốt cuối tháng, trả ngày 15 tháng sau"],
-          ["Thưởng nhỏ", "2 lần/năm (tháng 7, tháng 12), 3.000 – 100.000 yên/lần"],
+          ["Thưởng nhỏ", "2 lần/năm (tháng 7, tháng 12), mỗi lần 3.000 – 100.000 yên"],
           ["Phụ cấp ăn", "140 yên × số ngày làm việc"],
           ["Tiền đi lại", "Thanh toán theo thực tế (theo quy định công ty)"],
           ["Khoản trừ", "Phí hội thân thiện 700 yên/tháng (trừ vào lương)"]
@@ -46,16 +139,16 @@ window.JOBS = [
           ["Giờ làm", "Làm theo ca trong khung 5:00 – 20:00. Làm thực tế 8 giờ, nghỉ giải lao nguyên tắc 1 giờ."],
           ["Làm thêm giờ", "Có (trung bình 10 – 20 giờ/tháng, tối đa 40 giờ/tháng)"],
           ["Ngày nghỉ", "9 ngày/tháng, nghỉ Tết, nghỉ hè. Từ 108 ngày/năm trở lên."],
-          ["Nghỉ phép có lương", "Theo luật, sau 6 tháng làm việc liên tục và đi làm từ 80% số ngày quy định trở lên"]
+          ["Nghỉ phép có lương", "Cấp theo luật sau 6 tháng làm việc liên tục và đi làm từ 80% số ngày quy định trở lên"]
         ]},
         { h: "Nhà ở và chế độ", rows: [
-          ["Ký túc xá", "Có nhà do công ty thuê. Tiền nhà khoảng 16.500 – 18.000 yên/tháng (công ty trả 70% tiền thuê 55.000 – 60.000 yên). Tiền điện nước, ga và chỗ đậu xe tự trả. Bảo hiểm hỏa hoạn do công ty trả. Có thể chọn phòng có sẵn nội thất."],
+          ["Ký túc xá", "Có nhà do công ty thuê. Tiền nhà khoảng 16.500 – 18.000 yên/tháng (công ty trả 70% tiền thuê 55.000 – 60.000 yên). Tiền điện nước, ga và chỗ đậu xe tự trả. Bảo hiểm hỏa hoạn do công ty trả. Có thể chọn phòng có sẵn nội thất nếu muốn."],
           ["Bảo hiểm", "Đầy đủ bảo hiểm xã hội (y tế, hưu trí, việc làm, tai nạn lao động)"],
-          ["Khác", "Cho mượn đồng phục (gồm giày bếp). Khám sức khỏe khi vào làm tự trả, sau 2 tháng làm việc được hỗ trợ tối đa 10.000 yên. Xét nghiệm phân do công ty trả. Không có trợ cấp thôi việc. Người ở xa được công ty trả tiền đi lại khi đến nhận việc (chi phí chuyển nhà tự trả)."],
+          ["Khác", "Cho mượn đồng phục (gồm giày bếp). Khám sức khỏe khi vào làm tự trả, sau 2 tháng làm việc được hỗ trợ tối đa 10.000 yên. Xét nghiệm phân do công ty trả. Không có trợ cấp thôi việc. Nếu ở xa, công ty trả tiền đi lại khi đến nhận việc (chi phí chuyển nhà tự trả)."],
           ["Hút thuốc", "Cấm hút thuốc trong khuôn viên (có chỗ hút thuốc ngoài trời)"]
         ]},
         { h: "Điều kiện ứng tuyển", rows: [
-          ["Tư cách", "Đáp ứng một trong hai điều kiện: ① Đang lưu trú với tư cách Kỹ năng đặc định số 1 ngành dịch vụ ăn uống (外食業). ② Đã hoàn thành thực tập kỹ năng ngành \"chế biến suất ăn tại cơ sở y tế, phúc lợi\"."],
+          ["Tư cách lưu trú", "Đáp ứng một trong các điều kiện sau: ① Đang lưu trú với tư cách Kỹ năng đặc định số 1 ngành dịch vụ ăn uống (外食業) ② Đã hoàn thành thực tập kỹ năng \"chế biến suất ăn tại cơ sở y tế, phúc lợi\""],
           ["Tiếng Nhật", "JLPT N4 trở lên"],
           ["Tuổi", "Không giới hạn"]
         ]}
@@ -69,13 +162,13 @@ window.JOBS = [
       wageMain: "တစ်နာရီ 1,200 ယန်း",
       wageSub: "လစဉ်ဝင်ငွေ ခန့်မှန်း - 206,400 ယန်းခန့် (တစ်ရက် 8 နာရီ × တစ်လ 21.5 ရက်၊ အချိန်ပိုကြေး မပါ)",
       points: [
-        "ဆေးရုံ၏ ထမင်းစားချိန် သတ်မှတ်ထားသဖြင့် နေ့စဉ်ဘဝ စီစဉ်ရ လွယ်ကူ",
+        "ဆေးရုံ၏ ထမင်းစားချိန် သတ်မှတ်ထားသဖြင့် နေ့စဉ်ဘဝကို ပုံမှန် ထိန်းရ လွယ်ကူ",
         "ဧည့်ဝန်ဆောင်မှု အလုပ် နည်း",
-        "အဆောင်ရှိ၊ အိမ်လခ 70% ကို ကုမ္ပဏီက ကျခံ"
+        "အဆောင် ရှိ (အိမ်လခ၏ 70% ကို ကုမ္ပဏီက ကျခံ)"
       ],
       sections: [
         { h: "အလုပ်", rows: [
-          ["အလုပ်အကြောင်းအရာ", "ဆေးရုံနှင့် လူမှုဖူလုံရေးဌာနများတွင် အစားအစာ ပြင်ဆင်ပေးခြင်း - ဟင်းခွဲထည့်ခြင်း၊ အစားအစာ ဝေငှခြင်း၊ ပန်းကန်ဆေးခြင်း၊ သန့်ရှင်းရေး စီမံခြင်း၊ မီးဖိုချောင် သန့်ရှင်းရေး စသည်။"],
+          ["အလုပ်အကြောင်းအရာ", "ဆေးရုံနှင့် လူမှုဖူလုံရေးဌာနများတွင် အစားအစာ ဝန်ဆောင်မှု - ဟင်းခွဲထည့်ခြင်း၊ အစားအစာ ဝေငှခြင်း၊ ပန်းကန်ဆေးခြင်း၊ သန့်ရှင်းရေး စီမံခြင်း၊ မီးဖိုချောင် သန့်ရှင်းရေး စသည်။"],
           ["လုပ်ငန်းအမျိုးအစား", "ဆေးဘက်・လူမှုဖူလုံရေးဌာနများအတွက် အစားအစာ ဝန်ဆောင်မှု (ကန်ထရိုက်)"],
           ["အလုပ်နေရာ", "ဆပ်ပိုရို၊ အာဆာဟိကာဝါ၊ ဟာကိုဒါတဲ၊ ခိတ်မိ (ဟော့ကိုက်ဒို)"],
           ["အလုပ်အမျိုးအစား", "စာချုပ်ဝန်ထမ်း (သက်တမ်း ကန့်သတ်ချက် မရှိ)။ အစမ်းခန့်ကာလ 2 လ (လစာနှင့် အခြေအနေ မပြောင်းလဲ)။"]
@@ -96,13 +189,13 @@ window.JOBS = [
           ["လစာပြည့် ခွင့်", "6 လ ဆက်တိုက် လုပ်ကိုင်ပြီး သတ်မှတ်ရက်၏ 80% နှင့်အထက် တက်ရောက်ပါက ဥပဒေအတိုင်း ပေး"]
         ]},
         { h: "နေထိုင်ရေးနှင့် အခြား", rows: [
-          ["အဆောင်", "ကုမ္ပဏီ ငှားထားသော အဆောင် ရှိ။ အဆောင်ခ တစ်လ 16,500 – 18,000 ယန်းခန့် (အိမ်လခ 55,000 – 60,000 ယန်း၏ 70% ကို ကုမ္ပဏီက ကျခံ)။ မီး၊ ရေ၊ ဓာတ်ငွေ့ခနှင့် ကားရပ်ခ ကိုယ်တိုင်ကျခံ။ မီးအာမခံ ကုမ္ပဏီကျခံ။ ပရိဘောဂပါ အခန်း ရွေးနိုင်။"],
+          ["အဆောင်", "ကုမ္ပဏီ ငှားထားသော အဆောင် ရှိ။ အဆောင်ခ တစ်လ 16,500 – 18,000 ယန်းခန့် (အိမ်လခ 55,000 – 60,000 ယန်း၏ 70% ကို ကုမ္ပဏီက ကျခံ)။ မီး၊ ရေ၊ ဓာတ်ငွေ့ခနှင့် ကားရပ်ခ ကိုယ်တိုင်ကျခံ။ မီးအာမခံ ကုမ္ပဏီကျခံ။ လိုချင်ပါက ပရိဘောဂပါ အခန်း ရွေးနိုင်။"],
           ["အာမခံ", "လူမှုဖူလုံရေး အာမခံ အပြည့်အစုံ (ကျန်းမာရေး၊ ပင်စင်၊ အလုပ်လက်မဲ့၊ အလုပ်ထိခိုက်မှု)"],
-          ["အခြား", "ယူနီဖောင်း ငှားပေး (မီးဖိုချောင်ဖိနပ် အပါအဝင်)။ အလုပ်ဝင်ချိန် ကျန်းမာရေးစစ်ဆေးခ ကိုယ်တိုင်ကျခံ၊ 2 လ လုပ်ကိုင်ပြီးနောက် အများဆုံး 10,000 ယန်း ပြန်ပေး။ ဝမ်းစစ်ဆေးခ ကုမ္ပဏီကျခံ။ အလုပ်ထွက် ထောက်ပံ့ကြေး မရှိ။ အဝေးမှ လာသူအတွက် အလုပ်စဝင်ချိန် ခရီးစရိတ် ကုမ္ပဏီကျခံ (အိမ်ပြောင်းစရိတ် ကိုယ်တိုင်ကျခံ)။"],
+          ["အခြား", "ယူနီဖောင်း ငှားပေး (မီးဖိုချောင်ဖိနပ် အပါအဝင်)။ အလုပ်ဝင်ချိန် ကျန်းမာရေးစစ်ဆေးခ ကိုယ်တိုင်ကျခံ၊ 2 လ လုပ်ကိုင်ပြီးနောက် အများဆုံး 10,000 ယန်း ပေး။ ဝမ်းစစ်ဆေးခ ကုမ္ပဏီကျခံ။ အလုပ်ထွက် ထောက်ပံ့ကြေး မရှိ။ အဝေးမှ လာပါက အလုပ်စဝင်ချိန် ခရီးစရိတ် ကုမ္ပဏီကျခံ (အိမ်ပြောင်းစရိတ် ကိုယ်တိုင်ကျခံ)။"],
           ["ဆေးလိပ်", "ဝင်းအတွင်း ဆေးလိပ်မသောက်ရ (အပြင်ဘက်တွင် ဆေးလိပ်သောက်ရန် နေရာ ရှိ)"]
         ]},
         { h: "လျှောက်ထားနိုင်သူ", rows: [
-          ["နေထိုင်ခွင့်", "အောက်ပါ တစ်ခုခုနှင့် ကိုက်ညီသူ - ① စားသောက်ဆိုင်လုပ်ငန်း (外食業) Tokutei Ginou 1 ဖြင့် နေထိုင်နေသူ။ ② \"ဆေးရုံ・လူမှုဖူလုံရေးဌာန အစားအစာ ထုတ်လုပ်ရေး\" Ginou Jisshu ပြီးဆုံးသူ။"],
+          ["နေထိုင်ခွင့်", "အောက်ပါ တစ်ခုခုနှင့် ကိုက်ညီသူ - ① စားသောက်ဆိုင်လုပ်ငန်း (外食業) Tokutei Ginou 1 ဖြင့် နေထိုင်နေသူ ② \"ဆေးရုံ・လူမှုဖူလုံရေးဌာန အစားအစာ ထုတ်လုပ်ရေး\" Ginou Jisshu ပြီးဆုံးသူ"],
           ["ဂျပန်စာ", "JLPT N4 နှင့်အထက်"],
           ["အသက်", "ကန့်သတ်ချက် မရှိ"]
         ]}
@@ -117,31 +210,118 @@ window.JOBS = [
     updated: "2026-12-09",
     icon: "building",
     companyName: "",
-    ja: { title: "建築施工管理" },
+
+    ja: {
+      title: "建築施工管理",
+      location: "本社：札幌市白石区／現場：札幌市および札幌近郊が中心（転勤なし）",
+      employment: "正社員（無期雇用）",
+      wageMain: "月給261,000円〜486,000円",
+      wageSub: "一律手当を含む。想定年収400万円〜700万円（経験・年齢・能力等を考慮し、会社規定により決定）",
+      points: [
+        "社員の平均勤続年数16年",
+        "資格取得の費用を援助（建築施工管理技士1級・2級、建築士など）",
+        "転勤なし。札幌に腰を据えて長く働ける"
+      ],
+      sections: [
+        { h: "仕事", rows: [
+          ["仕事内容", "建設現場の施工管理。仮設計画、施工計画、原価管理、安全管理、工程管理、品質管理など、一連の施工管理業務を担当。オフィスビル、福祉施設、公共施設、商業施設、集合住宅、注文住宅など、幅広い案件に携わります。"],
+          ["業種", "建築工事の設計・施工／土木工事の施工"],
+          ["勤務地", "本社：北海道札幌市白石区。現場：札幌市および札幌近郊が中心。転勤なし。"],
+          ["雇用形態", "正社員（無期雇用）"]
+        ]},
+        { h: "給与・手当", rows: [
+          ["賃金", "月給261,000円〜486,000円（一律手当を含む）。経験・年齢・能力等を考慮し、会社規定により決定。"],
+          ["想定年収", "400万円〜700万円"],
+          ["昇給・賞与", "昇給 年1回。賞与 年2回（3月・12月）、過去実績4か月分。"],
+          ["各種手当", "通勤手当、資格手当、住宅手当、扶養手当、現場手当、燃料手当など"],
+          ["時間外労働", "あり。時間外手当などの詳細は、経験・条件に応じて確認のうえ決定。"]
+        ]},
+        { h: "勤務時間・休日", rows: [
+          ["勤務時間", "8:00〜17:30（休憩1時間30分）"],
+          ["休日", "土曜日、日曜日、祝日、夏季休暇、年末年始休暇、オリンピック休暇、ワールドカップ休暇。年間休日124日前後（会社のカレンダーによる）。"]
+        ]},
+        { h: "待遇", rows: [
+          ["保険", "社会保険完備（健康保険、厚生年金、雇用保険、労災保険）"],
+          ["福利厚生", "退職金制度、再雇用制度、育児・介護休業制度、資格取得資金援助、資格取得お祝い金、奨学金助成制度、社員旅行、社員懇親会など"],
+          ["受動喫煙防止", "屋内全面禁煙"]
+        ]},
+        { h: "応募資格", rows: [
+          ["必須", "建築施工管理の実務経験／普通自動車運転免許"],
+          ["歓迎", "建築施工管理技士、建築士などの資格をお持ちの方"],
+          ["在留資格", "就労可能な在留資格をお持ちの方、または取得・変更が可能な方"],
+          ["日本語", "N2程度を想定。資格がなくても、日本の職場で日本人と積極的にコミュニケーションを取り、仕事を通じて同程度の日本語力を身につけている方も対象。"],
+          ["年齢", "不問（経験・能力を重視）"]
+        ]}
+      ]
+    },
+
+    en: {
+      title: "Construction site manager (building construction)",
+      location: "Head office: Shiroishi-ku, Sapporo / Sites: mainly Sapporo and nearby areas (no transfers)",
+      employment: "Full-time employee (permanent)",
+      wageMain: "Monthly salary 261,000 – 486,000 yen",
+      wageSub: "Includes a fixed allowance. Expected annual income 4 – 7 million yen (decided by company rules, considering experience, age and ability).",
+      points: [
+        "Average length of employment: 16 years",
+        "Financial support for qualifications (1st/2nd-class construction management engineer, architect, etc.)",
+        "No transfers. You can settle in Sapporo and work long-term"
+      ],
+      sections: [
+        { h: "Job", rows: [
+          ["Job description", "Construction site management: temporary works planning, construction planning, cost control, safety management, schedule management, quality control and other site management tasks. You will work on a wide range of projects: office buildings, welfare facilities, public facilities, commercial facilities, apartment buildings, custom-built houses, etc."],
+          ["Industry", "Building design and construction / civil engineering construction"],
+          ["Work location", "Head office: Shiroishi-ku, Sapporo, Hokkaido. Sites: mainly Sapporo and nearby areas. No transfers."],
+          ["Employment type", "Full-time employee (permanent)"]
+        ]},
+        { h: "Pay and allowances", rows: [
+          ["Pay", "Monthly salary 261,000 – 486,000 yen (including a fixed allowance). Decided by company rules, considering experience, age and ability."],
+          ["Expected annual income", "4 – 7 million yen"],
+          ["Pay raise / Bonus", "Pay raise once a year. Bonus twice a year (March and December); past record: 4 months' salary."],
+          ["Allowances", "Commuting, qualification, housing, family, site, fuel allowances, etc."],
+          ["Overtime", "Yes. Details such as overtime pay are confirmed and decided according to experience and conditions."]
+        ]},
+        { h: "Working hours and days off", rows: [
+          ["Working hours", "8:00 – 17:30 (1 hour 30 minutes break)"],
+          ["Days off", "Saturdays, Sundays, national holidays, summer holidays, New Year holidays, Olympic holidays, World Cup holidays. About 124 days off per year (according to the company calendar)."]
+        ]},
+        { h: "Benefits", rows: [
+          ["Insurance", "Full social insurance (health insurance, pension, employment insurance, workers' accident insurance)"],
+          ["Welfare", "Retirement allowance, re-employment system, childcare/family care leave, financial support for qualifications, congratulatory payment for qualifications, scholarship support, company trips, staff social events, etc."],
+          ["Smoking", "No smoking anywhere indoors"]
+        ]},
+        { h: "Requirements", rows: [
+          ["Required", "Practical experience in building construction management / ordinary driver's license"],
+          ["Preferred", "Qualifications such as construction management engineer or architect"],
+          ["Residence status", "A residence status that allows work, or the ability to obtain or change to one"],
+          ["Japanese", "Around N2. Even without the certificate, you are eligible if you have reached a similar level through actively communicating with Japanese colleagues at work in Japan."],
+          ["Age", "No limit (experience and ability are valued)"]
+        ]}
+      ]
+    },
 
     vn: {
       title: "Quản lý thi công xây dựng (kiến trúc)",
       location: "Trụ sở: quận Shiroishi, Sapporo / Công trường: chủ yếu ở Sapporo và vùng lân cận (không thuyên chuyển)",
       employment: "Nhân viên chính thức (không thời hạn)",
       wageMain: "Lương tháng 261.000 – 486.000 yên",
-      wageSub: "Đã gồm phụ cấp cố định. Thu nhập năm dự kiến 4 – 7 triệu yên (quyết định theo kinh nghiệm, tuổi và năng lực).",
+      wageSub: "Đã gồm phụ cấp cố định. Thu nhập năm dự kiến 4 – 7 triệu yên (quyết định theo quy định công ty, dựa trên kinh nghiệm, tuổi và năng lực).",
       points: [
         "Thời gian làm việc bình quân của nhân viên: 16 năm",
         "Hỗ trợ chi phí lấy chứng chỉ (施工管理技士 cấp 1, 2, kiến trúc sư...)",
-        "Không thuyên chuyển, gắn bó lâu dài tại Sapporo"
+        "Không thuyên chuyển. Có thể ổn định và làm việc lâu dài tại Sapporo"
       ],
       sections: [
         { h: "Công việc", rows: [
-          ["Nội dung", "Quản lý thi công tại công trường xây dựng: lập kế hoạch công trình tạm, kế hoạch thi công, quản lý chi phí, an toàn, tiến độ và chất lượng. Tham gia nhiều loại công trình: tòa nhà văn phòng, cơ sở phúc lợi, công trình công cộng, thương mại, nhà chung cư, nhà ở theo thiết kế riêng..."],
+          ["Nội dung công việc", "Quản lý thi công tại công trường xây dựng: kế hoạch công trình tạm, kế hoạch thi công, quản lý chi phí, an toàn, tiến độ, chất lượng... Tham gia nhiều loại công trình: tòa nhà văn phòng, cơ sở phúc lợi, công trình công cộng, thương mại, nhà chung cư, nhà ở theo thiết kế riêng..."],
           ["Ngành", "Thiết kế và thi công công trình kiến trúc / thi công công trình dân dụng"],
           ["Nơi làm việc", "Trụ sở: quận Shiroishi, thành phố Sapporo, Hokkaido. Công trường: chủ yếu ở Sapporo và vùng lân cận. Không thuyên chuyển."],
           ["Hình thức", "Nhân viên chính thức (không thời hạn)"]
         ]},
         { h: "Lương và phụ cấp", rows: [
-          ["Lương", "Lương tháng 261.000 – 486.000 yên (đã gồm phụ cấp cố định). Quyết định theo kinh nghiệm, tuổi và năng lực theo quy định công ty."],
+          ["Lương", "Lương tháng 261.000 – 486.000 yên (đã gồm phụ cấp cố định). Quyết định theo quy định công ty, dựa trên kinh nghiệm, tuổi và năng lực."],
           ["Thu nhập năm dự kiến", "4 – 7 triệu yên"],
           ["Tăng lương / Thưởng", "Tăng lương 1 lần/năm. Thưởng 2 lần/năm (tháng 3, tháng 12), thực tế các năm trước: 4 tháng lương."],
-          ["Các loại phụ cấp", "Phụ cấp đi lại, phụ cấp chứng chỉ, phụ cấp nhà ở, phụ cấp gia đình, phụ cấp công trường, phụ cấp nhiên liệu..."],
+          ["Các loại phụ cấp", "Phụ cấp đi lại, chứng chỉ, nhà ở, gia đình, công trường, nhiên liệu..."],
           ["Làm thêm giờ", "Có. Chi tiết như tiền làm thêm giờ sẽ được xác nhận và quyết định theo kinh nghiệm, điều kiện."]
         ]},
         { h: "Thời gian làm việc và ngày nghỉ", rows: [
@@ -157,7 +337,7 @@ window.JOBS = [
           ["Bắt buộc", "Có kinh nghiệm thực tế quản lý thi công kiến trúc / Có bằng lái xe ô tô thông thường"],
           ["Ưu tiên", "Có chứng chỉ 建築施工管理技士, kiến trúc sư..."],
           ["Tư cách lưu trú", "Có tư cách lưu trú được phép làm việc, hoặc có thể xin cấp / chuyển đổi"],
-          ["Tiếng Nhật", "Khoảng N2. Không cần chứng chỉ N2 nếu bạn đã có trình độ tương đương nhờ chủ động giao tiếp với người Nhật trong công việc."],
+          ["Tiếng Nhật", "Khoảng N2. Dù không có chứng chỉ, bạn vẫn có thể ứng tuyển nếu đã đạt trình độ tương đương nhờ chủ động giao tiếp với người Nhật tại nơi làm việc ở Nhật."],
           ["Tuổi", "Không giới hạn (coi trọng kinh nghiệm và năng lực)"]
         ]}
       ]
